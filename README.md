@@ -10,7 +10,7 @@ Les fichiers cBioPortal complets sont trop volumineux pour GitHub.
 Pour les récupérer : cbioportal.org, ouvrir l'étude ci-dessus, onglet Download.
 
 ## Refaire les analyses
-Ouvrir cp.ipynb dans Google Colab et exécuter les cellules dans l'ordre.
+Ouvrir cp(1).ipynb dans Google Colab et exécuter les cellules dans l'ordre.
 
 ## Outils
 Python, lifelines, statsmodels, RDKit, Open Babel, AutoDock Vina 1.2.5.
